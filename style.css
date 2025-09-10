@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho{
+    height: 50px;
+    background-color:brown;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.cabecalho a{
+    color: wheat;
+    font-size: 20px;
+    text-decoration: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+.sessao1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.div1{
+    height: 200px;
+    background-color: rgb(44, 245, 4);
+    width: 33.33%;
+}
+.div1 img{
+    height: 100%;
+    width: 100%;
+}
+
+.div2{
+    height: 200px;
+    background-color: rgb(245, 241, 0);
+    width: 33.33%;
+    text-align: center;
+    align-items: center;
+}
+
+.div3{
+    height: 200px;
+    background-color: rgb(60, 0, 199);
+    width: 33.33%;
+}
+
+
+.sessao2{
+    display: flex;
+    justify-content: space-between;
+}
+
+.div4{
+    height: 200px;
+    background-color: darkkhaki;
+    width: 33.33%;
+}
+.div5{
+    height: 200px;
+    background-color: rgb(8, 8, 4);
+    width: 33.33%;
+}
+.div6{
+    height: 200px;
+    background-color: rgb(87, 82, 9);
+    width: 33.33%;
+}
+.div7{
+    height: 200px;
+    background-color: rgb(255, 238, 0);
+    width: 33.33%;
+}
+
+.rodape{
+    height: 50px;
+    background-color:brown;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.rodape a,p{
+    color: wheat;
+    font-size: 20px;
+    text-decoration: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+/*RESPONSIVIDADE*/
+/*RESPONSIVIDADE*/
+/*RESPONSIVIDADE*/
+/*RESPONSIVIDADE*/
+
+@media (max-width: 768px){
+.sessao1{
+    flex-wrap: wrap;
+}
+
+    .div1,.div2{
+        width: 50%;
+    }
+    .div3{
+        width: 100%;
+    }
+    
+    .sessao2{
+        flex-wrap: wrap;
+    }
+    .div4, 
+    .div5,
+    .div6,
+    .div7 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 420px){
+    .cabecalho{
+        flex-direction: column;
+        height: 100px;
+    }
+    .cabecalho a{
+        font-size: 5px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        color: black;
+    }
+
+    .sessao1,
+    .sessao2{
+        flex-direction: column;
+    }
+    .div1,
+    .div2,
+    .div3,
+    .div4,
+    .div5,
+    .div6,
+    .div7{
+        width: 100%;
+    }
+}
